@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма обратной связи - Портфолио</title>
+    <style>
+        
+        * {
+            box-sizing: border-box;
+        }
+
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f4f7fc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .form-wrapper {
+            background: white;
+            max-width: 620px;
+            width: 100%;
+            padding: 30px 35px;
+            border-radius: 20px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+            border: 1px solid #e2e8f0;
+        }
+
+        h1 {
+            font-size: 26px;
+            font-weight: 600;
+            color: #0b1e33;
+            margin-top: 0;
+            margin-bottom: 8px;
+        }
+
+        .subhead {
+            color: #5b6f87;
+            margin-top: -4px;
+            margin-bottom: 25px;
+            font-size: 15px;
+            border-bottom: 1px solid #eef2f6;
+            padding-bottom: 16px;
+        }
+
+        
+        fieldset {
+            border: 1px solid #dde3ea;
+            border-radius: 14px;
+            padding: 20px 22px 22px;
+            margin-bottom: 22px;
+            background: #fafcff;
+        }
+
+        legend {
+            font-weight: 600;
+            color: #1a334d;
+            padding: 0 10px;
+            font-size: 16px;
+        }
+
+        .field-group {
+            margin-bottom: 16px;
+        }
+
+        .field-group:last-of-type {
+            margin-bottom: 0;
+        }
+
+        label {
+            display: block;
+            font-weight: 500;
+            color: #1f3a57;
+            margin-bottom: 4px;
+            font-size: 14px;
+        }
+
+
+        input.inherit-font,
+        select.inherit-font {
+            font-family: inherit;
+        }
+
+        input:not([type="radio"]):not([type="checkbox"]),
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px 14px;
+            border: 1px solid #ccd7e6;
+            border-radius: 10px;
+            font-size: 15px;
+            background: white;
+            transition: 0.2s;
+            color: #0b1e33;
+        }
+
+        input:not([type="radio"]):not([type="checkbox"]):focus,
+        select:focus,
+        textarea:focus {
+            border-color: #3b6cb7;
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(59, 108, 183, 0.12);
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 90px;
+        }
+
+        .radio-group,
+        .checkbox-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px 18px;
+            padding-top: 4px;
+        }
+
+        .radio-group label,
+        .checkbox-group label {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 400;
+            font-size: 14px;
+            color: #1f3a57;
+            cursor: pointer;
+        }
+
+        .radio-group input[type="radio"],
+        .checkbox-group input[type="checkbox"] {
+            width: 17px;
+            height: 17px;
+            accent-color: #2a5f9e;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+
+        .checkbox-group label {
+            font-weight: 500;
+        }
+
+        /*Конфликт стилей для кнопки*/
+        
+        button {
+            background: #b0c4db;
+            border: none;
+            padding: 12px 28px;
+            font-size: 17px;
+            font-weight: 600;
+            border-radius: 40px;
+            color: #1a2e44;
+            cursor: pointer;
+            transition: 0.2s;
+            width: 100%;
+            margin-top: 6px;
+            letter-spacing: 0.3px;
+        }
+
+        
+        .btn-submit {
+            background: #1e5bbf;
+            color: white;
+        }
+
+        
+    
+
+        button.btn-submit {
+            background: #0f3b7a;
+            color: white;
+        }
+
+        button.btn-submit:hover {
+            background: #092b5a;
+            transform: scale(1.01);
+        }
+
+        
+        .hint {
+            font-size: 13px;
+            color: #6d7f97;
+            margin-top: 4px;
+        }
+
+        .required-star {
+            color: #b22234;
+            margin-left: 2px;
+        }
+
+        .footnote {
+            font-size: 13px;
+            color: #5b6f87;
+            margin-top: 14px;
+            text-align: center;
+            border-top: 1px solid #eef2f6;
+            padding-top: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-wrapper">
+        <h1>📬 Свяжитесь со мной</h1>
+        <div class="subhead">Заполните форму, и я отвечу в ближайшее время</div>
+
+        <!--ФОРМА ОБРАТНОЙ СВЯЗИ-->
+        <form action="#" method="POST">
+
+            <!--Контакты-->
+            <fieldset>
+                <legend>👤 Контактные данные</legend>
+
+                <div class="field-group">
+                    <label for="name-id">Имя <span class="required-star">*</span></label>
+                    <input type="text" id="name-id" name="username" placeholder="Например: Данил" required class="inherit-font">
+                </div>
+
+                <div class="field-group">
+                    <label for="email-id">Email <span class="required-star">*</span></label>
+                    <input type="email" id="email-id" name="email" placeholder="example@gmail.ru" required>
+                </div>
+            </fieldset>
+
+            <!--Детали проекта-->
+            <fieldset>
+                <legend>📋 О проекте</legend>
+
+                <div class="field-group">
+                    <label for="project-type">Тип проекта</label>
+                    <select id="project-type" name="project_type" class="inherit-font">
+                        <option value="">Выберите</option>
+                        <option value="website">Веб-сайт</option>
+                        <option value="app">Приложение</option>
+                        <option value="design">Дизайн</option>
+                    </select>
+                </div>
+
+                <div class="field-group">
+                    <label>Бюджет</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="budget" value="<50k"> &lt; 50тыс</label>
+                        <label><input type="radio" name="budget" value="50-100k"> 50тыс – 100тыс</label>
+                        <label><input type="radio" name="budget" value=">100k"> &gt; 100тыс</label>
+                    </div>
+                </div>
+
+                <div class="field-group">
+                    <label for="message-id">Сообщение</label>
+                    <textarea id="message-id" name="message" rows="4" placeholder="Опишите вашу идею или задачу..."></textarea>
+                </div>
+            </fieldset>
+
+            <!--Согласие и отправка-->
+            <fieldset>
+                <legend>✅ Подтверждение</legend>
+
+                <div class="field-group checkbox-group">
+                    <label>
+                        <input type="checkbox" name="agreement" required>
+                        Я согласен на обработку персональных данных <span class="required-star">*</span>
+                    </label>
+                    <div class="hint">Обязательно для отправки</div>
+                </div>
+            </fieldset>
+
+            
+            <button type="submit" class="btn-submit">Отправить запрос</button>
+
+        </form>
+
+        <div class="footnote">
+            
+        </div>
+    </div>
+
+</body>
+</html>
